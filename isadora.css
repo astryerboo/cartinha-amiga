@@ -1,0 +1,67 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #f5e6d3, #e8cfae);
+    font-family: Georgia, serif;
+}
+.container {
+    background-color: rgba(255, 248, 220, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 16px;
+
+    background-color: #d4a373;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #b5835a;
+    transform: scale(1.05);
+}
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+}
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Georgia, serif;
+
+    background: linear-gradient(270deg, #f5e6d3, #e8cfae, #d4a373, #f5e6d3);
+    background-size: 800% 800%;
+
+    animation: gradientMove 10s ease infinite;
+}
